@@ -1,0 +1,13 @@
+{
+  "schema": "repotrail/workflow-v1",
+  "snapshotId": "fa3c5046db7bb0687246b200a55e85e361d7da3ce4d6786c21cd690ff9dc8ded",
+  "partial": false,
+  "totals": {
+    "modules": 0,
+    "connections": 0,
+    "annotations": 0
+  },
+  "modules": [],
+  "connections": [],
+  "annotations": []
+}
