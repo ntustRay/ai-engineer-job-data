@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "documentation",
+  "entrypoints": [
+    {
+      "path": "README.md",
+      "purpose": "目前資料專案的用途與範圍"
+    },
+    {
+      "path": "TODO.md",
+      "purpose": "待確認的職缺來源、欄位、日期與去重規則"
+    },
+    {
+      "path": "agents/architecture/README.md",
+      "purpose": "專案架構、主要流程與修改入口"
+    }
+  ],
+  "commands": {
+    "diff": "git diff --check"
+  }
+}
